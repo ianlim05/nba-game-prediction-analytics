@@ -17,9 +17,9 @@ A machine learning project that predicts NBA game outcomes using historical team
 - **Programming:** Python
 - **Data Processing:** Pandas, NumPy
 - **Machine Learning:** Scikit-learn, XGBoost
-- **Visualisation:** Matplotlib, Streamlit
+- **Data Visualisation:** Matplotlib
+- **Dashboard Development:** Streamlit, Microsoft Power BI
 - **Data Source:** NBA API
-- **Business Intelligence:** Microsoft Power BI
 
 ## Project Structure
 
