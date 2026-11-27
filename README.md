@@ -10,6 +10,7 @@ A machine learning project that predicts NBA game outcomes using historical team
 - Game outcome prediction using Logistic Regression, Random Forest and XGBoost.
 - Model evaluation using Accuracy, Precision, Recall, F1-score and ROC-AUC.
 - Interactive Streamlit dashboard for game predictions and team performance analysis.
+- Power BI dashboards for NBA overview, team performance and model evaluation.
 
 ## Technologies
 
@@ -29,7 +30,6 @@ nba-game-prediction-analytics/
 │   ├── raw/
 │   └── processed/
 ├── models/
-├── notebooks/
 ├── powerbi/
 ├── reports/
 │   └── figures/
@@ -63,7 +63,15 @@ Evaluation is conducted across two periods:
 | 1 | 2022–23 to 2024–25 | 2025–26 |
 | 2 | 2022–23 to 2025–26 | 2026–27 |
 
-Logistic Regression was selected as the final model based on the average ROC-AUC across both evaluation periods.
+### Average Model Performance
+
+| Model | Accuracy | F1-score | ROC-AUC |
+|---|---:|---:|---:|
+| Logistic Regression | 65.44% | 70.28% | 71.29% |
+| Random Forest | 64.99% | 70.82% | 71.19% |
+| XGBoost | 64.48% | 69.53% | 69.30% |
+
+Logistic Regression was selected as the final model because it achieved the highest average ROC-AUC (71.29%) across both evaluation periods.
 
 ## Streamlit Dashboard
 
@@ -97,4 +105,24 @@ streamlit run app/streamlit_app.py
 
 ## Power BI Dashboard
 
-Power BI dashboard files and related resources are available in the `powerbi/` directory.
+The Power BI report includes three interactive pages:
+
+- **NBA Overview:** Game statistics, home and away wins, and scoring trends.
+- **Team Performance:** Team wins, losses, win percentage, scoring, rebounds and assists.
+- **Model Evaluation:** Model performance comparison and evaluation across testing seasons.
+
+Power BI report: `powerbi/NBA_Analytics_Dashboard.pbix`
+
+## Dashboard Preview
+
+### Streamlit Application
+
+![Streamlit Dashboard](reports/figures/streamlit_dashboard.png)
+
+### Power BI Dashboard
+
+![NBA Overview](reports/figures/nba_overview.png)
+
+![Team Performance](reports/figures/team_performance.png)
+
+![Model Evaluation](reports/figures/model_evaluation.png)
